@@ -1,0 +1,78 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Statistics Notebook"
+  navbar:
+    left:
+      - text: "R Help"
+        menu:
+          - text: "R Commands"
+            href: RCommands.qmd
+          - text: "R Markdown Hints"
+            href: RMarkdownHints.qmd
+          - text: "R Cheatsheets & Notes"
+            href: RCheatSheetsAndNotes.qmd
+          - text: "Data Sources"
+            href: DataSources.qmd
+      - text: "Describing Data"
+        menu:
+          - text: "Graphical Summaries"
+            href: GraphicalSummaries.qmd
+          - text: "Numerical Summaries"
+            href: NumericalSummaries.qmd
+      - text: "Making Inference"
+        menu:
+          - text: "Making Inference"
+            href: MakingInference.qmd
+          - text: "t Tests"
+            href: tTests.qmd
+          - text: "Wilcoxon Tests"
+            href: WilcoxonTests.qmd
+          - text: "Kruskal-Wallis Test"
+            href: Kruskal.qmd
+          - text: "ANOVA"
+            href: ANOVA.qmd
+          - text: "Linear Regression"
+            href: LinearRegression.qmd
+          - text: "Logistic Regression"
+            href: LogisticRegression.qmd
+          - text: "Chi Squared Tests"
+            href: ChiSquaredTests.qmd
+          - text: "Randomization"
+            href: PermutationTests.qmd
+      - text: "Analyses"
+        menu:
+          - text: "Analysis Rubric"
+            href: Analyses/AnalysisRubric.qmd
+          - text: "Good Example Analysis"
+            href: Analyses/StudentHousing.qmd
+          - text: "Poor Example Analysis"
+            href: Analyses/StudentHousingPOOR.qmd
+          - text: "Rent"
+            href: Analyses/Rent.qmd
+          - text: "Stephanie"
+            href: Analyses/Stephanie.qmd
+          - text: "High School Seniors"
+            href: Analyses/t Tests/HighSchoolSeniors.qmd
+          - text: "Recalling Words"
+            href: Analyses/Wilcoxon Tests/RecallingWords.qmd
+          - text: "My Two-way ANOVA"
+            href: Analyses/ANOVA/MyTwoWayANOVA.qmd
+          - text: "Food"
+            href: Analyses/Kruskal-Wallis Test/Food.qmd
+          - text: "My Simple Linear Regression"
+            href: Analyses/Linear Regression/MySimpleLinearRegression.qmd
+          - text: "Car Prices"
+            href: Analyses/Linear Regression/CarPrices.qmd
+          - text: "My Logistic Regression"
+            href: Analyses/Logistic Regression/MyLogisticRegression.qmd
+          - text: "My Chi-squared Test"
+            href: Analyses/Chi Squared Tests/MyChiSquaredTest.qmd
+
+format:
+  html:
+    theme: cerulean
+    css: styles.css
+    highlight-style: tango

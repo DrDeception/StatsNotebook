@@ -1,0 +1,32 @@
+---
+title: "Student Housing Costs"
+---
+
+
+```{r, warning=FALSE, message=FALSE}
+library(mosaic)
+Rent <- read.csv("../Data/Rent.csv", header=TRUE)
+```
+
+<br />
+
+#### Background
+
+I got data from a university housing website. I wanted to see how much rent costs for students.
+
+<br />
+
+#### Analysis
+
+
+```{r, echo=FALSE}
+hist(Rent$Price, xlab="", main="")
+```
+
+
+#### Interpretation
+
+Houssing seems to cost around a 1000 dollers.
+
+
+
